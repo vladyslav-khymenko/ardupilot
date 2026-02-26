@@ -53,7 +53,7 @@ const AP_Param::GroupInfo AP_VideoTX::var_info[] = {
     // @DisplayName: Video Transmitter Band
     // @Description: Video Transmitter Band
     // @User: Standard
-    // @Values: 0:Band A,1:Band B,2:Band E,3:Airwave,4:RaceBand,5:Low RaceBand,6:1G3 Band A,7:1G3 Band B,8:Band X,9:3G3 Band A,10:3G3 Band B
+    // @Values: 0:Band A,1:Band B,2:Band E,3:Airwave,4:RaceBand,5:Low RaceBand,6:AKK_F,7:AKK_L,8:Band X,9:3G3_A,10:AKK_U,11:P,12:l,13:U,14:O,15:C,16:DEC1 REGBIST,17:DEC1 BAYDA,18:DEC1 ZODIAC,19:DEC1 PRESENTE
     AP_GROUPINFO("BAND",  4, AP_VideoTX, _band, 0),
 
     // @Param: FREQ

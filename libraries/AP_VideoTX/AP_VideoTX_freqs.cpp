@@ -29,11 +29,18 @@ Band band_1G3_A{{1080, 1120, 1160, 1200, 1240, 1280, 1320, 1360}, "1G3_A"};  // 
 Band band_1G3_B{{1080, 1120, 1160, 1200, 1258, 1280, 1320, 1360}, "1G3_B"};  // 7 1G3_B
 Band band_3G3_B{{3170, 3190, 3210, 3230, 3250, 3270, 3290, 3310}, "3G3_B"};  // A Band 3G3_B
 
+// DEC1 bands
+Band band_DEC1_M{{4200, 4300, 4400, 4500, 4600, 4700, 4800, 4900}, "DEC1_M"};  // DEC1 REGBIST
+Band band_DEC1_S{{4215, 4308, 4415, 4515, 4615, 4715, 4815, 4915}, "DEC1_S"};  // DEC1 BAYDA
+Band band_DEC1_V{{4250, 4350, 4450, 4550, 4650, 4750, 4850, 4950}, "DEC1_V"};  // DEC1 ZODIAC
+Band band_DEC1_P{{4266, 4366, 4466, 4566, 4666, 4766, 4866, 4966}, "DEC1_P"};  // DEC1 PRESENTE
+
 // CAUTION: MAX_BANDS * BAND_CHANNELS_NUM <= 256 (1 byte), otherwise libraries/AP_RCTelemetry/AP_CRSF_Telem.cpp, update_vtx_params()
 // and other functions should be updated
 // Note: SmartAudio v2.0 uses internal bands of a particular VTX unlike IRC Tramp
 Band freqs_generic[]{band_A, band_B, band_E, band_F, band_R, band_L, band_AKK_F, band_AKK_L, band_X
-    , band_3G3_A, band_AKK_U, band_P, band_l, band_U, band_O, band_C};
+    , band_3G3_A, band_AKK_U, band_P, band_l, band_U, band_O, band_C
+    , band_DEC1_M, band_DEC1_S, band_DEC1_V, band_DEC1_P};
 constexpr uint8_t MAX_BANDS_GENERIC = sizeof(freqs_generic) / sizeof(freqs_generic[0]);
 
 Band freqs_akk8[]{band_O, band_L, band_U, band_AKK_F, band_X, band_l
